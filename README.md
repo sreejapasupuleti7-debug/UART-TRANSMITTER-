@@ -21,6 +21,14 @@ For this project, we use the following configuration:
 
 - Start bit: TX goes LOW (logic 0) to indicate the beginning of a frame.
 
+- ## Week 2 — Baud Generator
+- Clock: 50,000,000 Hz (20 ns period)
+- Tested baud rates: 9600 (`DIVISOR = 5208`, ~104.17 µs) and 19200 (`DIVISOR = 2604`, ~52.08 µs)
+- RTL: [baud_generator.v](week2/baud_generator.v)
+- Testbench: [tb_baud_generator.v](week2/tb_baud_generator.v)
+- Waveforms: [9600 baud](week2/wave_9600.png), [19200 baud](week2/wave_19200.png)
+-
+
 - Data bits: 8 bits are transmitted, starting with the Least Significant Bit (LSB).
 
 - Stop bit: TX returns HIGH (logic 1), indicating the end of the frame.
