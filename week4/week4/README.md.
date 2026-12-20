@@ -1,0 +1,36 @@
+Week 4 – UART Transmitter and Receiver
+
+Project Overview
+
+This project implements UART (Universal Asynchronous Receiver Transmitter) communication using Verilog HDL.
+
+Modules
+
+1. UART Transmitter (TX)
+
+- Converts parallel data into serial data.
+- Transmits data using start, data, and stop bits.
+- Uses an FSM-based design.
+
+2. UART Receiver (RX)
+
+- Receives serial data.
+- Uses mid-bit sampling to detect incoming data.
+- Converts serial data into parallel data.
+- Detects framing errors.
+
+3. Testbench
+
+- Connects UART TX and RX in loopback mode.
+- Tests the transmission of the message "HELLO".
+- Checks received data against transmitted data.
+
+Simulation
+
+Simulator: Icarus Verilog
+
+Expected Result
+
+The receiver should correctly receive all five characters: H, E, L, L, O.
+
+Note: Simulation results must be verified before reporting the test as passed.
