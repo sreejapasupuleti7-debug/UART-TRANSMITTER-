@@ -34,3 +34,15 @@ Expected Result
 The receiver should correctly receive all five characters: H, E, L, L, O.
 
 Note: Simulation results must be verified before reporting the test as passed.
+EDA Playground Simulation
+
+EDA Playground Link: https://www.edaplayground.com/x/6ujW
+
+Simulation Evidence
+
+The following screenshots demonstrate the Week 4 UART TX-RX implementation:
+
+1. UART TX and RX code.
+2. Testbench code.
+3. Simulation output showing all five PASS results.
+4. EPWave waveform.
